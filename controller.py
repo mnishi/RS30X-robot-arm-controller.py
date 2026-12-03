@@ -537,7 +537,7 @@ class Controller:
         self.status[Controller.EStatKey.busy] = False 
         self.controller = RS30XController()
         f = open("kineparam.yaml", "r")
-        d = yaml.load(f)
+        d = yaml.safe_load(f)
         f.close()
         self.kinematics = Kinematics(**d)
         self.queue = Queue()
@@ -912,7 +912,7 @@ if __name__ == '__main__':
         port = int(sys.argv[2])
     
     f = open("ctrlparam.yaml", "r")
-    d = yaml.load(f)
+    d = yaml.safe_load(f)
     f.close()
     controller = Controller(**d)
 

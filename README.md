@@ -29,7 +29,7 @@ RS30X-robot-arm-controller.py is a 6 axis robotic arm controller via FUTABA RS30
  * Start controller
 
     ```sh
-    $ python controller.py
+    $ python3 controller.py
     ```
 
  * Access http://your_host_address:8000
